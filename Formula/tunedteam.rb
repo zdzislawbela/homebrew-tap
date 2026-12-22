@@ -2,8 +2,8 @@ class Tunedteam < Formula
   desc "Multi-agent dev environment for Claude Code in tmux"
   homepage "https://github.com/zdzislawbela/tunedteam"
   license "MIT"
-  url "https://github.com/zdzislawbela/tunedteam/archive/refs/tags/v0.2.49.tar.gz"
-  sha256 "dab61fb800e754b7443fc2d813e24ba095021376601454dc307276a58922fa5d"
+  url "https://github.com/zdzislawbela/tunedteam/archive/refs/tags/v0.2.50.tar.gz"
+  sha256 "cd82f9e8936edb07131baa0de599ff98ee20b69faa6738ea2a7210768b08ecc0"
   head "https://github.com/zdzislawbela/tunedteam.git", branch: "main"
 
   depends_on "tmux"
